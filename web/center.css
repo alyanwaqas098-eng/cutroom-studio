@@ -1,0 +1,24 @@
+#aiPage{max-width:1140px;margin:0 auto}
+#aiPage h1{font-size:27px;letter-spacing:-.7px;margin:0 0 4px}
+#aiPage h2{font-size:17px;letter-spacing:-.25px;margin:0}
+#aiPage h3{font-size:15px;margin:0}
+#aiPage p{font-size:13px;color:var(--dim);margin:5px 0;line-height:1.5}
+#aiPage small{display:block;color:var(--dim);font-size:12px}
+.aiHeading,.aiService,.aiRun{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.aiHeading{margin-bottom:20px}
+.aiGrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(296px,1fr);gap:18px;align-items:start}
+#aiPage .stack{display:flex;flex-direction:column;gap:14px}
+.aiCard{border:1px solid var(--line);border-radius:14px;padding:21px;background:var(--panel)}
+.aiCard label{font-size:13px;color:#c5cfe4;width:100%}
+.aiCard input,.aiCard select{color:var(--ink);margin-top:6px;display:block}
+.aiCard .primary{align-self:flex-start}
+.aiGauges{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:23px 0}
+.aiGauge strong{font-size:22px;font-weight:530;font-variant-numeric:tabular-nums}
+.aiGauge b{font-size:13px;font-weight:450}
+.aiTrack{height:7px;border-radius:6px;background:#303748;margin:8px 0;overflow:hidden}
+.aiTrack i{display:block;border-radius:6px;background:#759dff;height:100%}
+.aiService,.aiRun{border-top:1px solid var(--line);padding-top:14px;margin-top:14px;overflow-wrap:anywhere}
+.aiRun>div:last-child{text-align:right}
+.aiHistory{margin-top:18px}
+#aiPage label+p{margin:-8px 0 0}
+@media(max-width:1010px){.aiGrid{grid-template-columns:1fr}.aiHeading{align-items:flex-start;flex-wrap:wrap}}

@@ -1,0 +1,33 @@
+.lab{--panel:#191d26;line-height:1.5}
+.lab h1{margin:5px 0 8px;letter-spacing:-.6px}
+.lab h2{font-size:18px;letter-spacing:-.2px}
+.labKicker{color:#97b8ff;letter-spacing:1.65px;font-size:11px;font-weight:620}
+.labCols{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;align-items:start;margin:22px 0}
+.labCols>*,.labEntry>div,.labFields>*{min-width:0}
+.labPane{border:1px solid #2c3342;background:var(--panel);border-radius:14px;padding:20px;gap:16px}
+.labPane summary{color:#b4ceff;cursor:pointer;font-weight:510;overflow-wrap:anywhere}
+.labPane details>label{margin-top:12px}
+.labPane label{min-width:0}
+.labPane input[type=file]{padding:11px;background:#12161f}
+.labDrop{padding:17px;border:1px dashed #4b5c80;border-radius:10px;background:#1d2535}
+.labEntry,.labFields,.labCompare,.labStats{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.labEntry{flex-wrap:wrap;overflow-wrap:anywhere}
+.labEntry .ytLink{white-space:normal}
+.labEntry img{width:84px;height:51px;object-fit:cover;border-radius:6px}
+.labFields,.labStats,.labCompare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.labStats{grid-template-columns:repeat(3,1fr);margin:12px 0}
+.labStats>div{background:#141821;border:1px solid #272e3e;border-radius:8px;padding:11px}
+.labStats b{display:block;font-size:18px;font-weight:540}
+.labStats small{font-size:11px}
+.labDemo{position:sticky;top:0}
+.labCompare label{width:100%}
+.labCompare video,.labCompare span{display:flex;justify-content:center;align-items:center;background:#0c0e14;width:100%;border-radius:9px;aspect-ratio:3/4;max-height:36vh;object-fit:contain;text-align:center}
+.labSources{margin-top:22px}
+.labSources #linkCamp{max-width:255px}
+#labChange{color:#b5ceff;font-size:13px}
+.launchOptions{display:grid;gap:10px}
+.launchOptions button{display:grid;justify-items:start;justify-content:start;padding:17px;white-space:normal;text-align:left;background:#212837;border:1px solid #343e51;border-radius:10px}
+.launchOptions button:hover{background:#283654;border-color:#7197ef}
+.launchOptions span{color:#aeb9cf;font-size:13px}
+@media(max-width:1060px){.labCols{grid-template-columns:1fr}.labDemo{position:static}}
+@media(max-height:740px){aside nav button{padding-block:5px}}

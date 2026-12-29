@@ -1,0 +1,14 @@
+.viewerOnly,.viewOnly [data-a=wide],.viewOnly #progress button{display:none}
+.viewOnly .viewerOnly{display:inline-flex}
+.footageBtn{background:#263758;color:#bfd4ff}
+dialog.large.footage{width:min(980px,95vw)}
+.footageGrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px}
+.footageGrid video{width:100%;border-radius:9px;background:#08090c;max-height:35vh}
+.footageGrid .row>*{min-width:0}.footageGrid .row{margin:10px 0}.footageGrid input{flex:1;width:75px}
+.footageGrid a{color:#9bbeff;text-decoration:none}.footageGrid p{font-size:13px;line-height:1.5;color:#acb5c5}
+#fbList{max-height:47vh;overflow:auto;margin:10px 0}
+#fbList button{display:flex;text-align:left;align-items:baseline;white-space:normal;width:100%;justify-content:flex-start;gap:12px;padding:10px}
+#fbList time{font:12px Consolas,monospace;color:#aac6ff;flex-shrink:0}
+#fbType{width:36%;flex:none}#fbSearch{width:60%;flex:1}
+@media(max-width:1100px){header .brand,header #saved{display:none}}
+@media(max-width:740px){.footageGrid{grid-template-columns:1fr}}
